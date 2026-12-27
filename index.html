@@ -51,14 +51,20 @@ section{padding:90px 22px;text-align:center;position:relative}
 #cover .guest{font-family:'Cormorant Garamond',serif;font-size:1.7rem;color:var(--gold2);margin-bottom:20px}
 
 /* HERO */
-#hero{min-height:100vh;display:flex;align-items:center;justify-content:center;color:#fff;overflow:hidden;padding:70px 22px 270px;background:radial-gradient(ellipse at 50% 100%,rgba(212,175,106,.38),transparent 62%),linear-gradient(#12040a,#3a0d1a 62%,#7a1e28)}
+#hero{min-height:100vh;display:flex;align-items:center;justify-content:center;color:#fff;overflow:hidden;padding:70px 0 0;flex-direction:column;align-items:stretch;justify-content:flex-start;background:radial-gradient(ellipse at 50% 100%,rgba(212,175,106,.38),transparent 62%),linear-gradient(#12040a,#3a0d1a 62%,#7a1e28)}
 .hp{width:168px;height:222px;margin:0 auto 22px;border:2px solid var(--gold);border-radius:200px 200px 14px 14px;padding:6px;background:var(--f1) 50% 58%/cover;background-origin:content-box;background-clip:content-box;box-shadow:0 0 50px rgba(212,175,106,.35)}
 @media(min-width:800px){.hp{width:200px;height:266px}}
 #hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 20% 15%,#fff,transparent),radial-gradient(1px 1px at 70% 25%,#fff,transparent),radial-gradient(1.5px 1.5px at 40% 38%,#f6e2a8,transparent),radial-gradient(1px 1px at 85% 10%,#fff,transparent),radial-gradient(1px 1px at 10% 55%,#fff,transparent),radial-gradient(1.5px 1.5px at 58% 8%,#fff,transparent),radial-gradient(1px 1px at 92% 45%,#f6e2a8,transparent);animation:tw 4s ease-in-out infinite alternate}
 @keyframes tw{to{opacity:.35}}
 #hero .wrap{z-index:2}
 .scene{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:max(100%,660px);max-width:1250px;height:auto;overflow:visible;z-index:1}
-@media(min-width:800px){#hero{padding-bottom:390px}.scene{max-width:880px}}
+#hero>.wrap{padding:0 22px;width:100%}
+.combo{--ch:clamp(340px,56vh,520px);position:relative;width:100%;height:var(--ch);margin-top:auto;flex:none}
+.cphoto{position:absolute;left:50%;top:0;transform:translateX(-50%);width:min(100%,calc(var(--ch)*1.6));height:100%;background:var(--f1) 46% 67%/auto 240%;background-repeat:no-repeat;filter:saturate(1.08) brightness(.95);-webkit-mask-image:radial-gradient(ellipse closest-side at 50% 50%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse closest-side at 50% 50%,#000 58%,transparent 100%)}
+.cphoto:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(179,38,46,.28))}
+.scene{max-width:min(880px,95vh)}
+@media(min-width:800px) and (orientation:landscape){.cphoto{width:min(100%,calc(var(--ch)*2.13));background-size:auto 320%;background-position:46% 62%}}
+@media(min-width:800px){#hero{padding-top:38px}#hero .names{font-size:clamp(3rem,min(15vw,10vh),5.2rem)}.count{margin-top:22px}}
 .wv{stroke-dasharray:30 22;animation:wv 6s linear infinite}@keyframes wv{to{stroke-dashoffset:-104}}
 .cov-br{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:max(100%,600px);opacity:.22;overflow:visible;pointer-events:none}
 .ft-br{width:max(100%,600px);max-width:1000px;height:auto;opacity:.35;display:block;margin:34px auto -60px;overflow:visible}
@@ -192,6 +198,15 @@ footer .script{font-size:3.2rem}
 
 <section id="hero">
   <div class="frame"></div>
+  
+  <div class="wrap rv">
+    <p class="sub" style="color:var(--gold)">Bumi Sriwijaya · Palembang</p>
+    <p style="letter-spacing:4px;font-size:.78rem;text-transform:uppercase;opacity:.9">Kami Akan Menikah</p>
+    <h1 class="names script gold">Rikki &amp; Fitri</h1>
+    <p class="date">Minggu · 20 Juni 2027</p>
+    <div class="count" id="count"></div>
+  </div>
+<div class="combo"><div class="cphoto"></div>
   <svg class="scene" viewBox="0 0 800 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
 <defs><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a1e28"/><stop offset="1" stop-color="#1c0810"/></linearGradient>
 <filter id="gl" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3"/></filter><filter id="bl" x="-50%" y="-10%" width="200%" height="120%"><feGaussianBlur stdDeviation="4"/></filter>
@@ -205,13 +220,6 @@ footer .script{font-size:3.2rem}
 <g><rect x="86" y="226" width="8" height="68" fill="#ffe7a8" opacity=".3" filter="url(#bl)"/><rect x="166" y="226" width="8" height="68" fill="#ffe7a8" opacity=".3" filter="url(#bl)"/><rect x="326" y="226" width="8" height="68" fill="#ffe7a8" opacity=".3" filter="url(#bl)"/><rect x="406" y="226" width="8" height="68" fill="#ffe7a8" opacity=".3" filter="url(#bl)"/><rect x="466" y="226" width="8" height="68" fill="#ffe7a8" opacity=".3" filter="url(#bl)"/><rect x="646" y="226" width="8" height="68" fill="#ffe7a8" opacity=".3" filter="url(#bl)"/><rect x="726" y="226" width="8" height="68" fill="#ffe7a8" opacity=".3" filter="url(#bl)"/><rect x="236" y="226" width="28" height="70" fill="#ff4a56" opacity=".35" filter="url(#bl)"/><rect x="536" y="226" width="28" height="70" fill="#ff4a56" opacity=".35" filter="url(#bl)"/></g>
 <g stroke="#f2d99b" stroke-width="1.4" fill="none" opacity=".4"><path class="wv" d="M-100 236H900"/><path class="wv" style="animation-duration:9s" d="M-100 252H900"/><path class="wv" style="animation-duration:7s" d="M-100 270H900"/></g>
 </svg>
-  <div class="wrap rv">
-    <div class="hp"></div>
-    <p class="sub" style="color:var(--gold)">Bumi Sriwijaya · Palembang</p>
-    <p style="letter-spacing:4px;font-size:.78rem;text-transform:uppercase;opacity:.9">Kami Akan Menikah</p>
-    <h1 class="names script gold">Rikki &amp; Fitri</h1>
-    <p class="date">Minggu · 20 Juni 2027</p>
-    <div class="count" id="count"></div>
   </div>
 </section>
 
